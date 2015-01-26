@@ -30,9 +30,9 @@ _09:00 - 11:00  CMIP6 requirements_
 
 _11:00 - 13:00  CMIP6 controlled vocabularies_
 
-_14:00 - 16:00  CMIP6 roadmap_
+_14:00 - 16:00  CMIP6 reporting_
 
-_16:00 - 18:00  CMIP6 reporting_
+_16:00 - 18:00  CMIP6 roadmap_
 
 ## Day 5 - Friday
 
