@@ -24,6 +24,8 @@ Agenda page is [here](https://github.com/ES-DOC/esdoc-docs/wiki/ES-DOC-2015-EU-W
 
 **Mark Elkington (MOHC)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
 
+**Charlotte Pascoe (STFC)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Thu]
+
 **Emma Hibling (MOHC)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
 
 **Eric Guilyardi (IPSL / Reading Uni.)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
