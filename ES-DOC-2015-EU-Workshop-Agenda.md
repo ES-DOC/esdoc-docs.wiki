@@ -18,11 +18,11 @@ _17:00 - 18:00  CIM 2.0 + pyesdoc_
 
 ## Day 3 - Wednesday  
 
-_09:00 - 09:30  pyesdoc - introduction_
+_09:00 - 09:30  pyesdoc introduction_
 
-_09:30 - 12:30  pyesdoc - in-depth_
+_09:30 - 12:30  pyesdoc in-depth_
 
-_14:00 - 16:00  pyesdoc usage_
+_14:00 - 16:00  pyesdoc planned usage_
 
 _16:00 - 18:00  pyesdoc futures_
 
