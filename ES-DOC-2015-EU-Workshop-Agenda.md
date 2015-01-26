@@ -1,6 +1,6 @@
 ## Day 1 - Monday
 
-_**14:00 - 18:00 Coding Sprint**_
+_14:00 - 18:00 Coding Sprint_
 
 ## Day 2 - Tuesday
 
