@@ -8,7 +8,7 @@ _09:00 - 09:30  Introduction_
 
 _09:30 - 11:00  Current eco-system review_
 
-_11:15 - 12:30  CIM v1 review_
+_11:15 - 12:30  CIM 1.0 review_
 
 _14:00 - 16:00  CIM 2.0 overview_
 
