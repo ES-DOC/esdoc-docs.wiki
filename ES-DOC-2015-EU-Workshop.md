@@ -22,16 +22,16 @@ Agenda page is here.
 
 Mark Greenslade (IPSL)&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu, Fri]
 
-Mark Elkington (MOHC)    [Tue, Wed, Thu]
+Mark Elkington (MOHC)&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
 
-Emma Hibling (MOHC)     [Tue, Wed, Thu]
+Emma Hibling (MOHC)&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
 
-Eric Guilyardi (IPSL / Reading Uni.)     [Tue, Wed, Thu]
+Eric Guilyardi (IPSL / Reading Uni.)&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
 
-Ksenia Gorges (DKRZ)     [Mon, Tue, Wed, Thu, Fri]
+Ksenia Gorges (DKRZ)&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu, Fri]
 
-Pavan Siligam (DKRZ)      [Mon, Tue, Wed, Thu, Fri]
+Pavan Siligam (DKRZ)&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu, Fri]
 
-Hans Ramthun (DKRZ)     [Mon, Tue, Wed, Thu]
+Hans Ramthun (DKRZ)&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu]
 
-Martina Stockhause (DKRZ)     [Mon, Tue, Wed, Thu]
+Martina Stockhause (DKRZ)&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu]
