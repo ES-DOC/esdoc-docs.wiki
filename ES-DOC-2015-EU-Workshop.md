@@ -20,18 +20,18 @@ Agenda page is here.
 
 ## Attendees
 
-Mark Greenslade (IPSL)&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu, Fri]
+**Mark Greenslade (IPSL)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu, Fri]
 
-Mark Elkington (MOHC)&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
+**Mark Elkington (MOHC)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
 
-Emma Hibling (MOHC)&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
+**Emma Hibling (MOHC)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
 
-Eric Guilyardi (IPSL / Reading Uni.)&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
+**Eric Guilyardi (IPSL / Reading Uni.)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
 
-Ksenia Gorges (DKRZ)&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu, Fri]
+**Ksenia Gorges (DKRZ)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu, Fri]
 
-Pavan Siligam (DKRZ)&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu, Fri]
+**Pavan Siligam (DKRZ)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu, Fri]
 
-Hans Ramthun (DKRZ)&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu]
+**Hans Ramthun (DKRZ)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu]
 
-Martina Stockhause (DKRZ)&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu]
+**Martina Stockhause (DKRZ)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu]
