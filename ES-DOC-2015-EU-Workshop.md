@@ -35,3 +35,5 @@ Agenda page is [here](https://github.com/ES-DOC/esdoc-docs/wiki/ES-DOC-2015-EU-W
 **Hans Ramthun (DKRZ)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu]
 
 **Martina Stockhause (DKRZ)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu]
+
+**Sebastian Denvil (IPSL)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
