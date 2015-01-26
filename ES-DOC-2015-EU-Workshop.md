@@ -16,7 +16,7 @@ Bed & Breakfast is provided at Coseners House.  Please forward required reservat
 
 ## Agenda
 
-Agenda page is here.
+Agenda page is [here](https://github.com/ES-DOC/esdoc-docs/wiki/ES-DOC-2015-EU-Workshop-Agenda).
 
 ## Attendees
 
