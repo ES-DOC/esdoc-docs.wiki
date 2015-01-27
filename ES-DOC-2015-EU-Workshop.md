@@ -39,3 +39,5 @@ Agenda page is [here](https://github.com/ES-DOC/esdoc-docs/wiki/ES-DOC-2015-EU-W
 **Martina Stockhause (DKRZ)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu]
 
 **Sebastian Denvil (IPSL)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
+
+**Ryan O'Kuinghttons (NOAA)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed]
