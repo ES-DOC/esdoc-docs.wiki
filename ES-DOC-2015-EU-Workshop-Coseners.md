@@ -1,17 +1,18 @@
 ## Meeting room requirements
 **Monday**  
 Hamilton Room  14:00 - 18:00  
+4 attendees in person  
 
 **Tuesday**  
-Hamilton Room  09:00 - 18:00
+Hamilton Room  09:00 - 18:00  
 13 attendees in person, 2 remotely
 
 **Wednesday**  
-Hamilton Room  09:00 - 18:00
+Hamilton Room  09:00 - 18:00  
 13 attendees in person, 2 remotely
 
 **Thursday**  
-Hamilton Room  09:00 - 18:00
+Hamilton Room  09:00 - 18:00  
 14 attendees in person, 2 remotely
 
 **Friday**  
