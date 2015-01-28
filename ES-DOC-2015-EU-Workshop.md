@@ -20,28 +20,28 @@ Agenda page is [here](https://github.com/ES-DOC/esdoc-docs/wiki/ES-DOC-2015-EU-W
 
 ## Attendees
 
-**Mark Greenslade (IPSL)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu, Fri]
+**Sebastian Denvil (IPSL)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
 
 **Mark Elkington (MOHC)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
 
-**Charlotte Pascoe (STFC)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Thu]
+**Ksenia Gorges (DKRZ)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu, Fri]
 
-**Emma Hibling (MOHC)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
+**Mark Greenslade (IPSL)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu, Fri]
 
 **Eric Guilyardi (IPSL / Reading Uni.)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
 
-**Ksenia Gorges (DKRZ)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu, Fri]
+**David Hassell (Uni. Reading)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
 
-**Pavan Siligam (DKRZ)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu, Fri]
+**Emma Hibling (MOHC)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
 
-**Hans Ramthun (DKRZ)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu]
-
-**Martina Stockhause (DKRZ)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu]
-
-**Sebastian Denvil (IPSL)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
+**Bryan Lawrence (BADC)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
 
 **Ryan O'Kuinghttons (NOAA)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed]
 
-**David Hassell (Uni. Reading)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
+**Charlotte Pascoe (STFC)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Thu]
 
-**Bryan Lawrence (BADC)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
+**Hans Ramthun (DKRZ)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu]
+
+**Pavan Siligam (DKRZ)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu, Fri]
+
+**Martina Stockhause (DKRZ)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed, Thu]
