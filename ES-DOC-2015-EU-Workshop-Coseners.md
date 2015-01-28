@@ -15,6 +15,26 @@ Hamilton Room  09:00 - 18:00
 Hamilton Room  09:00 - 18:00  
 13 attendees in person, 2 remotely
 
+## Catering Requirements
+
+**Monday**  
+Afternoon tea break  
+
+**Tuesday**  
+Morning tea break  
+Lunch  
+Afternoon tea break  
+
+**Wednesday**  
+Morning tea break  
+Lunch  
+Afternoon tea break  
+
+**Thursday**  
+Morning tea break  
+Lunch  
+Afternoon tea break  
+
 ## B & B Reservations  
 
 **Mark Greenslade**  
