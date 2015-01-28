@@ -38,7 +38,7 @@
 ## B & B Reservation Requirements
 
 **Mark Greenslade**  
-* Mon, Tue, Wed, Thu
+* Mon, Tue, Wed
 
 **Mark Elkington**  
 * Mon, Tue, Wed
