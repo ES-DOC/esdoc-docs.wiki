@@ -4,36 +4,36 @@
 * 4 attendees in person  
 
 **Tuesday**  
-Hamilton Room  09:00 - 18:00  
-13 attendees in person, 3 remotely
+* Hamilton Room  09:00 - 18:00  
+* 13 attendees in person, 3 remotely
 
 **Wednesday**  
-Hamilton Room  09:00 - 18:00  
-13 attendees in person, 3 remotely
+* Hamilton Room  09:00 - 18:00  
+* 13 attendees in person, 3 remotely
 
 **Thursday**  
-Hamilton Room  09:00 - 18:00  
-13 attendees in person, 3 remotely
+* Hamilton Room  09:00 - 18:00  
+* 13 attendees in person, 3 remotely
 
 ## Catering Requirements
 
 **Monday**  
-Afternoon tea break  
+* Afternoon tea break  
 
 **Tuesday**  
-Morning tea break  
-Lunch  
-Afternoon tea break  
+* Morning tea break  
+* Lunch  
+* Afternoon tea break  
 
 **Wednesday**  
-Morning tea break  
-Lunch  
-Afternoon tea break  
+* Morning tea break  
+* Lunch  
+* Afternoon tea break  
 
 **Thursday**  
-Morning tea break  
-Lunch  
-Afternoon tea break  
+* Morning tea break  
+* Lunch  
+* Afternoon tea break  
 
 ## B & B Reservations  
 
