@@ -38,34 +38,34 @@
 ## B & B Reservations  
 
 **Mark Greenslade**  
-&nbsp;&nbsp;&nbsp;Mon, Tue, Wed, Thu
+* Mon, Tue, Wed, Thu
 
 **Mark Elkington**  
-&nbsp;&nbsp;&nbsp;Mon, Tue, Wed
+* Mon, Tue, Wed
 
 **Emma Hibling**  
-&nbsp;&nbsp;&nbsp;Mon, Tue, Wed
+* Mon, Tue, Wed
 
 **Eric Guilyardi**  
-&nbsp;&nbsp;&nbsp;Tue, Wed
+* Tue, Wed
 
 **Ksenia Gorges**  
-&nbsp;&nbsp;&nbsp;Sun, Mon, Tue, Wed, Thu
+* Sun, Mon, Tue, Wed, Thu
 
 **Pavan Siligam**  
-&nbsp;&nbsp;&nbsp;Sun, Mon, Tue, Wed, Thu
+* Sun, Mon, Tue, Wed, Thu
 
 **Hans Ramthun**  
-&nbsp;&nbsp;&nbsp;Mon, Tue, Wed
+* Mon, Tue, Wed
 
 **Martina Stockhause**  
-&nbsp;&nbsp;&nbsp;Mon, Tue, Wed
+* Mon, Tue, Wed
 
 **Sebastian Denvil**  
-&nbsp;&nbsp;&nbsp;Mon, Tue, Wed
+* Mon, Tue, Wed
 
 **Ryan O'Kuinghttons**  
-&nbsp;&nbsp;&nbsp;Sun, Mon, Tue
+* Sun, Mon, Tue
 
 
 
