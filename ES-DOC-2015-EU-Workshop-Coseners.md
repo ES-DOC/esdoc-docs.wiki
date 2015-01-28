@@ -1,4 +1,4 @@
-## Meeting room requirements
+## Meeting Room Requirements
 **Monday**  
 * Hamilton Room  14:00 - 18:00  
 * 4 attendees in person  
@@ -35,7 +35,7 @@
 * Lunch  
 * Afternoon tea break  
 
-## B & B Reservations  
+## B & B Reservation Requirements
 
 **Mark Greenslade**  
 * Mon, Tue, Wed, Thu
