@@ -1,20 +1,20 @@
-## Meeting times and attendances
-**Monday**
-14:00 - 18:00
+## Meeting room requirements
+**Monday**  
+Hamilton Room  14:00 - 18:00  
 
-**Tuesday**
-09:00 - 18:00
+**Tuesday**  
+Hamilton Room  09:00 - 18:00
 13 attendees in person, 2 remotely
 
-**Wednesday**
-09:00 - 18:00
+**Wednesday**  
+Hamilton Room  09:00 - 18:00
 13 attendees in person, 2 remotely
 
-**Thursday**
-09:00 - 18:00
+**Thursday**  
+Hamilton Room  09:00 - 18:00
 14 attendees in person, 2 remotely
 
-**Friday**
+**Friday**  
 
 ## B & B Reservations  
 
