@@ -15,8 +15,6 @@ Hamilton Room  09:00 - 18:00
 Hamilton Room  09:00 - 18:00  
 14 attendees in person, 2 remotely
 
-**Friday**  
-
 ## B & B Reservations  
 
 **Mark Greenslade**  
