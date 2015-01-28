@@ -43,3 +43,5 @@ Agenda page is [here](https://github.com/ES-DOC/esdoc-docs/wiki/ES-DOC-2015-EU-W
 **Ryan O'Kuinghttons (NOAA)**&nbsp;&nbsp;&nbsp;&nbsp;[Mon, Tue, Wed]
 
 **David Hassell (Uni. Reading)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
+
+**Bryan Lawrence (BADC)**&nbsp;&nbsp;&nbsp;&nbsp;[Tue, Wed, Thu]
