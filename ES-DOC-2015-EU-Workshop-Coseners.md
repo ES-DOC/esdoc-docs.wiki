@@ -9,7 +9,7 @@
 **Emma Hibling**  
 &nbsp;&nbsp;&nbsp;Mon, Tue, Wed
 
-**Eric Guilyardi**
+**Eric Guilyardi**  
 &nbsp;&nbsp;&nbsp;Tue, Wed
 
 **Ksenia Gorges**  
@@ -24,10 +24,10 @@
 **Martina Stockhause**  
 &nbsp;&nbsp;&nbsp;Mon, Tue, Wed
 
-**Sebastian Denvil**
+**Sebastian Denvil**  
 &nbsp;&nbsp;&nbsp;Mon, Tue, Wed
 
-**Ryan O'Kuinghttons**
+**Ryan O'Kuinghttons**  
 &nbsp;&nbsp;&nbsp;Sun, Mon, Tue
 
 
