@@ -12,7 +12,7 @@
 * 13 attendees in person, 3 remotely
 
 **Thursday**  
-* Hamilton Room  09:00 - 18:00  
+* Hamilton Room  09:00 - 17:00  
 * 13 attendees in person, 3 remotely
 
 ## Catering Requirements
