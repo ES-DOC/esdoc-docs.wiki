@@ -1,3 +1,21 @@
+## Meeting times and attendances
+**Monday**
+14:00 - 18:00
+
+**Tuesday**
+09:00 - 18:00
+13 attendees in person, 2 remotely
+
+**Wednesday**
+09:00 - 18:00
+13 attendees in person, 2 remotely
+
+**Thursday**
+09:00 - 18:00
+14 attendees in person, 2 remotely
+
+**Friday**
+
 ## B & B Reservations  
 
 **Mark Greenslade**  
