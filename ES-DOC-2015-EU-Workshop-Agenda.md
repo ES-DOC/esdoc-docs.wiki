@@ -1,4 +1,8 @@
-## Day 1 - Monday
+## Day 1 - Monday  
+### Where
+Thames Room
+
+### Schedule
 
 _14:00 - 18:00 Coding Sprint_
 
