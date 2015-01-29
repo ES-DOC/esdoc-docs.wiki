@@ -18,22 +18,22 @@
 ## Catering Requirements
 
 **Monday**  
-* Afternoon tea break  
+* 15:30 Afternoon tea break  
 
 **Tuesday**  
-* Morning tea break  
-* Lunch  
-* Afternoon tea break  
+* 10:30 Morning tea break  
+* 12:30 Lunch  
+* 15:30 Afternoon tea break  
 
 **Wednesday**  
-* Morning tea break  
-* Lunch  
-* Afternoon tea break  
+* 10:30 Morning tea break  
+* 12:30 Lunch  
+* 15:30 Afternoon tea break  
 
 **Thursday**  
-* Morning tea break  
-* Lunch  
-* Afternoon tea break  
+* 10:30 Morning tea break  
+* 12:30 Lunch  
+* 15:00 Afternoon tea break  
 
 ## B & B Reservation Requirements
 
