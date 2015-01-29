@@ -1,6 +1,6 @@
 ## Meeting Room Requirements
 **Monday**  
-* Hamilton Room  14:00 - 18:00  
+* Thames Room  14:00 - 18:00  
 * 4 attendees in person  
 
 **Tuesday**  
