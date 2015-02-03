@@ -9,11 +9,11 @@
 
 **Wednesday**  
 * Hamilton Room  09:00 - 18:00  
-* 13 attendees in person, 3 remotely
+* 14 attendees in person, 3 remotely
 
 **Thursday**  
 * Hamilton Room  09:00 - 17:00  
-* 13 attendees in person, 3 remotely
+* 14 attendees in person, 3 remotely
 
 ## Catering Requirements
 
@@ -45,6 +45,9 @@
 
 **Emma Hibling**  
 * Mon, Tue, Wed
+
+**Francesca Guglielmo** 
+* Wed, Thu  
 
 **Eric Guilyardi**  
 * Tue, Wed
