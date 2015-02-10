@@ -13,8 +13,10 @@ _09:30 - 11:00  Current eco-system review_
 _11:15 - 12:30  CIM 1.0 review_
 
 _14:00 - 16:00  CIM 2.0 overview_
+See figures at [Bryan's Bitbucket for CIM NB thinking directory](https://bitbucket.org/bnlawrence/esdoc-nb/src/c0a2aadb281f2fbd25a9dd06e8e06e3a65f6a537/thinking/?at=master)
 
 _16:00 - 17:00  CIM 2.0 notebook_
+See code at [Bryan's Bitbucket for CIM NB](https://bitbucket.org/bnlawrence/esdoc-nb)
 
 _17:00 - 18:00  CIM 2.0 + pyesdoc_
 
