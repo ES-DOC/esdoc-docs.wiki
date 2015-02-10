@@ -18,6 +18,8 @@ See figures at [Bryan's Bitbucket for CIM NB thinking directory](https://bitbuck
 _16:00 - 17:00  CIM 2.0 notebook_
 See code at [Bryan's Bitbucket for CIM NB](https://bitbucket.org/bnlawrence/esdoc-nb)
 
+Raw notes from Tuesday are available [here](https://www.evernote.com/l/AJMbrf45gopFuI6pbiy4BlsvfOr52UtjMsQ). These will be worked up in the near future.
+
 _17:00 - 18:00  CIM 2.0 + pyesdoc_
 
 ## Day 3 - Wednesday - Hamilton Room  
