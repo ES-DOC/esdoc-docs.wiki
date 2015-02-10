@@ -1,8 +1,10 @@
+# IS-ENES2 ES-DOC 2015 EU Meeting
+
 ## Day 1 - Monday - Thames Room  
 
 _14:00 - 18:00 Coding Sprint_
 
-## Day 2 - Tuesday - Hamilton Room  
+## Day 2 - Tuesday - Quiet Room  
 
 _09:00 - 09:30  Introduction_
 
@@ -26,7 +28,7 @@ _14:00 - 16:00  pyesdoc planned usage_
 
 _16:00 - 18:00  pyesdoc futures_
 
-## Day 4 - Thursday - Hamilton Room  
+## Day 4 - Thursday - Quiet Room  
 
 _09:00 - 11:00  CMIP6 requirements_
 
