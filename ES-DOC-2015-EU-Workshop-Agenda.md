@@ -33,6 +33,7 @@ _14:00 - 16:00  pyesdoc planned usage_
 _16:00 - 18:00  pyesdoc futures_
 
 ## Day 4 - Thursday - Quiet Room  
+[Google Doc here](https://docs.google.com/a/ncas.ac.uk/document/d/1hUqnzyzv0YTU7i0Fkrvcz5KtANrjqn5dy3xwe1KvTzc/edit)
 
 _09:00 - 11:00  CMIP6 requirements_
 
