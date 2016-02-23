@@ -1,5 +1,5 @@
 ## Overview
-The Model Component Properties comparator supports Earth System Model (ESM) inter-comparison.  It allows the user to view and compare information relating to the set of components that an ESM may use.  The user is guided through the process of selecting a set of models, components and properties.  Once the selection process is complete the user can view a comparison report in either HTML or CSV formats.  The CSV format is exportable to a spreadsheet for further analysis.  Help  information is available at all times by pressing the _**Help**_ button in the comparator toolbar.
+The comparator supports Earth System Model (ESM) inter-comparison.  It allows the user to view and compare information relating to the set of components that an ESM may use.  The user is guided through the process of selecting a set of models, components and properties.  Once the selection process is complete the user can view a comparison report in either HTML or CSV formats.  The CSV format is exportable to a spreadsheet for further analysis.  Help  information is available at all times by pressing the _**Help**_ button in the comparator toolbar.
 
 Note - The comparator is a browser application designed to be used in conjunction with a mouse.  It is not designed for tablets and/or smart phones at this time.  The following browsers are supported : FireFox, Chrome, IE9+.
 
