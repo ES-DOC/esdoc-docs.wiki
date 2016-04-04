@@ -1,88 +1,54 @@
-# Constraints
-
-The ES-DOC meta-programming ontology schema formalism (as applied to CIM v1 & CIM v2) supports the notion of constraints.  A constraint applies to a named property with in a class definition.  Each declared constraint mutates either the class interface, the instance constructor, and / or instance validation.  
+# Constraints in the compact notation
 
 #### Regular Expression 
-
-A class property value can be constrained using a regular expression.  Downstream applications should enforce the constraint on instances.
-
-    'constraint':[
-        ('property-name', 'regex', 'a-regular-expression') 
-     ] 
-
-For example 
-   
-    'property': [
-         ('latitude', 'int', '1.1', "Integer latitude")     
-    ]
-
-could be constrained like this:
 
     'constraint' : [
          ('latitude','regex','[0-8]?[0-9]')
     ]
 
-**or in the compact syntax:** *`'latitude': {'regex': '[0-8]?[0-9]'},`* 
+##### Compact syntax
 
-#### Closed Enumerations 
+    'latitude': {'regex': '[0-8]?[0-9]'}
 
-By default a class property value linked to an enumeration has an open enumeration:
-
-    'properties':[
-        ('property-name', 'enumeration', '1.1', 'some enumerated property') 
-     ] 
-
-To constrain the the enumeration to be closed the following constraint can be defined:
+#### Closed Enumerations
 
     'constraints':[
         ('property-name', 'enum-extensibilty', False)
     ]
 
-**or in the compact syntax:** *`'property-name': {'enum-extensibilty': False},`*
+##### Compact syntax
 
-(NB: An alternative formalism exploiting a modification of the cardinality was discussed - see the section on cardinality on the [[Properties]] page, it might be that version will be preferred.) 
+    'property-name': {'enum-extensibilty': False}
 
 #### Cardinality 
-
-The cardinality of a class property is defined as part of the property definition:
-
-    'properties':[
-        ('property-name', 'some_type', '0.N', 'some interesting property') 
-     ] 
-
-Sub-classes can constrain the cardinality definition in order to 'remove' the property:  
 
     'constraints':[
          ('property-name', 'cardinality', '0.0')
     ]
 
-**or in the compact syntax:** *`'property-name': {'cardinality': '0.0'},`*
-
-Sub-classes can constrain the cardinality definition in order to mark the property as required:  
-
      'constraints':[
          ('property-name', 'cardinality', '1.N')
      ]
 
-**or in the compact syntax:** *`'property-name': {'cardinality': '1.N'},`*
+##### Conpact syntax
+
+    'property-name': {'cardinality': '0.0'}
+
+    'property-name': {'cardinality': '1.N'}
 
 #### Constant Value
-
-In some cases a sub-class can constrain a super-class by imposing a value on the property. This is most likely to happen in an extension vocabulary (which will generally use a different, more compact, syntax), so we don't expect to see this often (if at all) in the main schema. However, the logic needs to be supported since in principle any extension vocabulary could be written using the main schema formalism, so it is defined here.
-
-Consider a property with, for example, a name which we want to constrain in the sub-class
-
-    'properties':[
-        ('name','str','0.1','the name of something, e.g. a scientific process') 
-     ] 
-
-It could be constrained in the sub-class as follows:
 
     'constraints':[
         ('name','constant', 'Cloud Physics')
     ]
 
-**or in the compact syntax:** *`'name': {'constant': 'Cloud Physics'},`*. **This constraint is a common case and has an equivalent, even more compact notation:** *`'name: 'Cloud Physics',`*.
+##### Compact syntax
+
+    'name': {'constant': 'Cloud Physics'}
+
+This constraint is a common case and has an equivalent, even more compact notation:
+
+    'name: 'Cloud Physics'
 
 When the parent property can have multiple values as in this case:
 
