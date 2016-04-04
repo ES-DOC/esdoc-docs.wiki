@@ -78,4 +78,7 @@ These last two examples could be dealt with by additional constraints on cardina
 
 #### Multiple constraints
 
-**In the compact syntax, multiple constriants on the same property are handled by multiple dictionary keys:** *`'latitude': {'cardinality': '1.1', 'regex': '[0-8]?[0-9]'},`* 
+In the compact syntax, multiple constriants on the same property are handled by multiple dictionary keys:
+
+    'latitude': {'cardinality': '1.1',
+                 'regex': '[0-8]?[0-9]'}
