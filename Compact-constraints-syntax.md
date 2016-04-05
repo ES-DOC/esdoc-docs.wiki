@@ -1,5 +1,9 @@
 # Constraints in the compact notation
 
+This document describes the compact constraint syntax. It does this by showing how the examples in the description of schema constraints are encoded in the compact notation.
+
+The examples are fully described in the [constraint wiki](https://github.com/ES-DOC/esdoc-cim/wiki/Constraints).
+
 #### Regular Expression 
 
     'constraint' : [
